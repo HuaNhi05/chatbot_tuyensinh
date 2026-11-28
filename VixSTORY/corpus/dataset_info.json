@@ -1,0 +1,54 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "corpus",
+  "dataset_name": "vix_story",
+  "dataset_size": 6359687,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/ura-hcmut/VixSTORY@acf7b9ef8c1c31363ab76d3992b72b263c61be94/corpus/corpus.parquet": {
+      "num_bytes": 2261481,
+      "checksum": null
+    }
+  },
+  "download_size": 2261481,
+  "features": {
+    "context_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "school_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "school_name": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "title": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 8621168,
+  "splits": {
+    "corpus": {
+      "name": "corpus",
+      "num_bytes": 6359687,
+      "num_examples": 3462,
+      "dataset_name": "vix_story"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

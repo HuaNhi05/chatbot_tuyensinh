@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot Tư Vấn Tuyển Sinh Đại Học</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background: #f0f4f8; display: flex; justify-content: center; align-items: center; height: 100vh; }
+        .chat-container { width: 100%; max-width: 720px; height: 88vh; background: #fff; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); display: flex; flex-direction: column; overflow: hidden; }
+        .chat-header { background: #1d4ed8; color: #fff; padding: 18px 24px; }
+        .chat-header h1 { font-size: 18px; font-weight: 600; }
+        .chat-header p { font-size: 13px; opacity: 0.85; margin-top: 4px; }
+        .chat-box { flex: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 16px; background: #f8fafc; }
+        .message { max-width: 82%; padding: 12px 16px; border-radius: 14px; font-size: 14.5px; line-height: 1.7;}
+        .user-msg { align-self: flex-end; background: #1d4ed8; color: #fff; border-bottom-right-radius: 4px; }
+        .bot-msg { align-self: flex-start; background: #fff; color: #1e293b; border: 1px solid #e2e8f0; border-bottom-left-radius: 4px; overflow-wrap: anywhere; }
+        .bot-msg .answer-content { white-space: normal; }
+        .bot-msg strong { font-weight: 700; color: #1d4ed8; }
+        .bot-msg p { margin: 0 0 10px; }
+        .bot-msg p:last-child { margin-bottom: 0; }
+        .bot-msg ul, .bot-msg ol { padding-left: 22px; margin: 8px 0; }
+        .bot-msg li { margin-bottom: 6px; }
+        .bot-msg h1, .bot-msg h2, .bot-msg h3 { margin: 10px 0 6px; font-size: 15px; }
+
+        .topic-badge { display: inline-block; background: #dbeafe; color: #1e40af; font-size: 11.5px; font-weight: 600; padding: 3px 8px; border-radius: 6px; margin-bottom: 6px; }
+        .sources { margin-top: 8px; padding-top: 8px; border-top: 1px dashed #e2e8f0; font-size: 12px; color: #64748b; }
+        .suggestions { display: flex; gap: 8px; padding: 10px 20px; background: #fff; border-top: 1px solid #f1f5f9; overflow-x: auto; }
+        .chip { background: #eff6ff; color: #1d4ed8; border: 1px solid #bfdbfe; padding: 6px 12px; border-radius: 20px; font-size: 12.5px; cursor: pointer; white-space: nowrap; transition: 0.2s; }
+        .chip:hover { background: #dbeafe; }
+        .input-area { display: flex; padding: 14px 20px; background: #fff; border-top: 1px solid #e2e8f0; gap: 10px; }
+        .input-area input { flex: 1; padding: 12px 16px; border: 1px solid #cbd5e1; border-radius: 10px; font-size: 14.5px; outline: none; }
+        .input-area input:focus { border-color: #1d4ed8; }
+        .input-area button { background: #1d4ed8; color: #fff; border: none; padding: 0 22px; border-radius: 10px; font-weight: 600; cursor: pointer; transition: 0.2s; }
+        .input-area button:hover { background: #1e40af; }
+        .input-area button:disabled { background: #94a3b8; cursor: not-allowed; }
+    </style>
+</head>
+<body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <h1>Trợ lý Tư vấn Tuyển sinh Đại học</h1>
+            <p>Hệ thống Hybrid RAG (BM25 + E5) & Qwen2.5</p>
+        </div>
+
+        <div class="chat-box" id="chatBox">
+            <div class="message bot-msg">
+                Xin chào! Bạn cần tra cứu thông tin gì về học phí, điểm chuẩn, phương thức xét tuyển hay chương trình đào tạo của các trường đại học?
+            </div>
+        </div>
+
+        <div class="suggestions">
+            <div class="chip" onclick="sendSuggestion(this)">Học phí ĐH Bách khoa chương trình tiêu chuẩn?</div>
+            <div class="chip" onclick="sendSuggestion(this)">Phương thức xét tuyển ĐH Công nghệ Thông tin?</div>
+            <div class="chip" onclick="sendSuggestion(this)">Học bổng tại ĐH Kinh tế - Luật?</div>
+        </div>
+
+        <form class="input-area" id="chatForm">
+            <input type="text" id="userInput" placeholder="Nhập câu hỏi tuyển sinh của bạn..." autocomplete="off" required>
+            <button type="submit" id="sendBtn">Gửi</button>
+        </form>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.6/dist/purify.min.js"></script>
+    <script>
+        // Giữ xuống dòng trong Markdown và hỗ trợ danh sách/tiêu đề.
+        marked.setOptions({ gfm: true, breaks: true });
+
+        const chatBox = document.getElementById("chatBox");
+        const chatForm = document.getElementById("chatForm");
+        const userInput = document.getElementById("userInput");
+        const sendBtn = document.getElementById("sendBtn");
+
+        // Mỗi trình duyệt có một mã phiên để backend duy trì ngữ cảnh hội thoại.
+        let sessionId = sessionStorage.getItem("chatbot_session_id");
+        if (!sessionId) {
+            sessionId = (window.crypto && crypto.randomUUID)
+                ? crypto.randomUUID()
+                : "session-" + Date.now() + "-" + Math.random().toString(16).slice(2);
+            sessionStorage.setItem("chatbot_session_id", sessionId);
+        }
+
+        function appendMessage(text, isUser, topic = "", sources = []) {
+            const div = document.createElement("div");
+            div.className = `message ${isUser ? "user-msg" : "bot-msg"}`;
+
+            if (isUser) {
+                div.textContent = text;
+            } else {
+                if (topic) {
+                    const badge = document.createElement("div");
+                    badge.className = "topic-badge";
+                    badge.textContent = "Chủ đề: " + topic;
+                    div.appendChild(badge);
+                    div.appendChild(document.createElement("br"));
+                }
+
+                const answer = document.createElement("div");
+                answer.className = "answer-content";
+
+                const answerText = text || "Hệ thống chưa nhận được câu trả lời.";
+                const renderedMarkdown = marked.parse(answerText);
+                answer.innerHTML = DOMPurify.sanitize(renderedMarkdown);
+
+                div.appendChild(answer);
+
+                if (Array.isArray(sources) && sources.length > 0) {
+                    const sourceBox = document.createElement("div");
+                    sourceBox.className = "sources";
+                    const strong = document.createElement("strong");
+                    strong.textContent = "Nguồn tham khảo: ";
+                    sourceBox.appendChild(strong);
+                    sourceBox.appendChild(document.createTextNode(sources.join(" | ")));
+                    div.appendChild(sourceBox);
+                }
+            }
+
+            chatBox.appendChild(div);
+            chatBox.scrollTop = chatBox.scrollHeight;
+            return div;
+        }
+
+        function sendSuggestion(el) {
+            userInput.value = el.textContent;
+            chatForm.dispatchEvent(new Event("submit"));
+        }
+
+        chatForm.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const message = userInput.value.trim();
+            if (!message) return;
+
+            appendMessage(message, true);
+            userInput.value = "";
+            userInput.disabled = true;
+            sendBtn.disabled = true;
+
+            const loadingDiv = appendMessage("Đang tra cứu dữ liệu tuyển sinh...", false);
+
+            try {
+                const res = await fetch("http://127.0.0.1:8000/api/chat", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ message, session_id: sessionId })
+                });
+
+                if (!res.ok) {
+                    throw new Error("Backend trả về HTTP " + res.status);
+                }
+
+                const data = await res.json();
+                loadingDiv.remove();
+                appendMessage(data.reply, false, data.topic, data.sources);
+            } catch (err) {
+                loadingDiv.remove();
+                appendMessage("Lỗi: Không thể kết nối đến Backend API (cổng 8000). Hãy kiểm tra lại Terminal.", false);
+            } finally {
+                userInput.disabled = false;
+                sendBtn.disabled = false;
+                userInput.focus();
+            }
+        });
+    </script>
+</body>
+</html>

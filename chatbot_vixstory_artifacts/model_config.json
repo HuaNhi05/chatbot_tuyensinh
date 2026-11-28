@@ -1,0 +1,17 @@
+{
+    "classifier_model": "FacebookAI/xlm-roberta-base",
+    "embedding_model": "intfloat/multilingual-e5-base",
+    "generation_model": "Qwen/Qwen2.5-1.5B-Instruct",
+    "top_k": 5,
+    "rrf_k": 20,
+    "bm25_weight": 1.2,
+    "dense_weight": 1.0,
+    "max_length": 256,
+    "labels": [
+        "chuong_trinh_dao_tao",
+        "hoc_phi_hoc_bong",
+        "nghe_nghiep_viec_lam",
+        "quy_che_quy_dinh",
+        "tuyen_sinh_xet_tuyen"
+    ]
+}

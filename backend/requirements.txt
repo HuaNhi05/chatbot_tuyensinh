@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+torch
+transformers
+sentence-transformers
+rank-bm25
+pyvi
+numpy
+scikit-learn
+accelerate

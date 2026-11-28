@@ -1,0 +1,11 @@
+                      precision    recall  f1-score   support
+
+chuong_trinh_dao_tao     0.9618    0.9869    0.9742       153
+    hoc_phi_hoc_bong     1.0000    1.0000    1.0000        84
+nghe_nghiep_viec_lam     0.9643    0.9310    0.9474        29
+    quy_che_quy_dinh     0.9798    0.9417    0.9604       103
+tuyen_sinh_xet_tuyen     0.9756    0.9877    0.9816        81
+
+            accuracy                         0.9756       450
+           macro avg     0.9763    0.9695    0.9727       450
+        weighted avg     0.9757    0.9756    0.9755       450

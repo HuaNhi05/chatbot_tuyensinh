@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# MacOS
+.DS_Store
+
+# Sensitive files
+.env
+
+# Model weights and checkpoints
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Training checkpoints
+training_checkpoints/

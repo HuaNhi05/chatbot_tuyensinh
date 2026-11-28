@@ -1,0 +1,276 @@
+﻿question,reference,prediction,ROUGE-1,ROUGE-2,ROUGE-L
+Trường Đại học Khoa học Tự nhiên có những loại học bổng nào?,"Tại Trường Đại học Khoa học Tự nhiên, học bổng được phân loại thành Xuất sắc, Giỏi và Khá dựa trên điểm trung bình và xếp loại rèn luyện.","Trường Đại học Khoa học Tự nhiên có hai loại học bổng chính:
+
+1. Học bổng toàn khóa dành cho tân sinh viên chương trình CLC Khoa Sinh học - Công nghệ Sinh học.
+2. Học bổng năm nhất dành cho tân sinh viên chương trình CLC Khoa Sinh học - Công nghệ Sinh học.",0.4888888888888889,0.2105263157894737,0.37037037037037035
+"So sánh các chương trình đào tạo liên quan đến tài chính và kinh doanh tại UEL, FTU, UEH và HCMUSSH.?","Tại UEL, các chương trình tập trung vào báo cáo tài chính, kiểm toán, kế toán quản trị và tư vấn thuế. FTU cung cấp chương trình Cử nhân Chất lượng cao với các ngành như Quản trị kinh doanh quốc tế, Kinh tế đối ngoại và Tài chính quốc tế. UEH có các chuyên ngành về Hệ thống thông tin quản lý, Hệ thống thông tin kinh doanh và Kỹ thuật phần mềm, Khoa học dữ liệu. HCMUSSH có giảng viên chuyên môn về kinh tế, tài chính, và có các hoạt động kết nối doanh nghiệp.","So sánh các chương trình đào tạo liên quan đến tài chính và kinh doanh tại UEL, FTU, UEH và HCMUSSH:
+
+1. UEL (Trường Đại học Kinh tế - Luật, ĐHQG-HCM):
+   - Nghiên cứu và áp dụng kiến thức chuyên sâu về tài chính và kinh doanh.
+   - Cung cấp các khóa học về tài chính và kinh doanh, bao gồm các chuyên ngành như Tài chính, Kế toán, Quản trị kinh doanh.
+   - Có chương trình đào tạo quốc tế hợp tác với SolBridge - ĐH Woosong (Hàn Quốc).",0.7730496453900709,0.3714285714285714,0.35460992907801425
+"Trường Đại học Khoa học Xã hội và Nhân văn và Trường Đại học Bách khoa có những quy định hay cơ hội gì về việc phát triển năng lực học thuật và nghề nghiệp cho sinh viên, đặc biệt liên quan đến công nghệ thông tin và các bậc học cao hơn?","Trường Đại học Khoa học Xã hội và Nhân văn tạo cơ hội cho sinh viên tiếp tục học thạc sĩ và tiến sĩ tại khoa, đồng thời chỉ ra rằng cử nhân có sở trường CNTT có thể đảm trách công tác quản lý, hỗ trợ ứng dụng CNTT. Trong khi đó, Trường Đại học Bách khoa có các quy định cụ thể về chuẩn kỹ năng CNTT (đạt chứng chỉ MOS, kiểm tra nội bộ) là điều kiện để xếp trình độ năm hai và đăng ký khóa luận tốt nghiệp. Trường cũng quy định về việc cải thiện điểm, cách tính điểm trung bình, và các điều kiện chi tiết để cấp bằng thạc sĩ, bao gồm việc nộp luận văn và xếp hạng tốt nghiệp dựa trên điểm tích lũy.","Trường Đại học Khoa học Xã hội và Nhân văn và Trường Đại học Bách khoa đều tạo điều kiện phát triển năng lực học thuật và nghề nghiệp cho sinh viên, đặc biệt trong lĩnh vực công nghệ thông tin:
+
+- Trường Đại học Khoa học Xã hội và Nhân văn: Sinh viên được trải nghiệm thực tế tại các dự án phát triển kỹ năng nghề nghiệp và năng lực làm việc, kết hợp đánh giá từ giảng viên và chuyên gia tại doanh nghiệp. Chương trình Co-operative Education mang lại nhiều lợi ích, giúp sinh viên chuẩn bị tốt cho sự nghiệp tương lai.
+
+- Trường Đại học Bách khoa: Sinh viên được đào tạo",0.731958762886598,0.31606217616580307,0.38144329896907214
+Học phí trọn gói theo học kỳ của sinh viên hệ VLVH tại Trường Đại học Bách khoa và Trường Đại học Ngoại thương được quy định như thế nào?,"Tại Trường Đại học Bách khoa trọn gói cho sinh viên hệ VLVH là 18.000.000 VNĐ/học kỳ chính, với 15 tín chỉ là định mức tính học phí trọn gói. Trường Đại học Ngoại thương có quy định về miễn, giảm học phí cho sinh viên có hoàn cảnh khó khăn theo Nghị định 81/2021/NĐ-CP, nhưng không nêu rõ mức học phí cụ thể.","Học phí trọn gói theo học kỳ của sinh viên hệ VLVH tại Trường Đại học Bách khoa và Trường Đại học Ngoại thương được quy định như sau:
+
+1. Trường Đại học Bách khoa:
+   - SV chuyển sang VLVH từ HK2/22-23 trở về sau, học phí tính trọn gói như SV VLVH tuyển sinh năm 2022/2023/2024.
+   - SV VLVH khóa 2017 chuyển sang VLVH từ HK1/22-23, học phí theo học kỳ chính là 18.000",0.6919431279620853,0.42105263157894735,0.38862559241706157
+Trường Đại học Khoa học Xã hội và Nhân văn và Trường Đại học Bách khoa có những lĩnh vực đào tạo và hoạt động nổi bật nào dành cho sinh viên?,"Trường Đại học Khoa học Xã hội và Nhân văn cung cấp ngành Triết học và các cơ hội như chương trình thực tập sinh Content & Media tại ASEANWINDOW với lương hỗ trợ 3.000.000 VNĐ/tháng, cùng khả năng tham gia các kỳ thi như Olympic Tin học Sinh viên (OLP). Trong khi đó, Trường Đại học Bách khoa đào tạo các kiến thức và kỹ năng trong lĩnh vực kỹ thuật khoan - khai thác và công nghệ dầu khí, bao gồm tìm kiếm thăm dò, thao tác xử lý, thực hành thí nghiệm, khoan khai thác, đo vẽ bản đồ, phân tích-đánh giá tầng chứa và tính trữ lượng dầu khí.","Trường Đại học Khoa học Xã hội và Nhân văn và Trường Đại học Bách khoa đều có những lĩnh vực đào tạo và hoạt động nổi bật như sau:
+
+- Trường Đại học Khoa học Xã hội và Nhân văn:
+  - Đào tạo đa dạng các ngành như Kinh tế, Quản trị kinh doanh, Luật, Y dược...
+  - Có nhiều chương trình liên kết quốc tế.
+  - Có quỹ tín dụng học tập hỗ trợ sinh viên.
+
+- Trường Đại học Bách khoa:
+  - Đào tạo đa dạng các ngành như Khoa học Công nghệ, Khoa học Xã hội, Khoa học Y dược",0.7000000000000001,0.34591194968553457,0.40625000000000006
+So sánh quy định về tỷ lệ phần trăm khối lượng chương trình đào tạo được thực hiện bằng lớp học trực tuyến giữa Đại học Kinh tế (UEH) và Trường Đại học Khoa học Tự nhiên (HCMUS) trong các trường hợp bất khả kháng.?,"Trong trường hợp thiên tai, dịch bệnh phức tạp và các trường hợp bất khả kháng khác, cả UEH và HCMUS đều thực hiện theo hướng dẫn của Bộ Giáo dục và Đào tạo. Tuy nhiên, UEH có quy định cụ thể về việc tối đa 30% tổng khối lượng chương trình đào tạo được thực hiện bằng lớp học trực tuyến đối với hình thức vừa làm vừa học, trong khi HCMUS áp dụng quy định này cho hình thức đào tạo chính quy.","Theo tài liệu tham khảo, tỷ lệ phần trăm khối lượng chương trình đào tạo được thực hiện bằng lớp học trực tuyến giữa Đại học Kinh tế (UEH) và Trường Đại học Khoa học Tự nhiên (HCMUS) có sự khác biệt:
+
+1. Đại học Kinh tế (UEH):
+- Tối đa 30% tổng khối lượng của chương trình đào tạo được thực hiện bằng lớp học trực tuyến.
+- Trường thực hiện theo hướng dẫn của Bộ Giáo dục và Đào tạo trong trường hợp thiên tai, dịch bệnh phức tạp hoặc bất khả kháng.
+
+2. Trường Đại học Khoa học Tự nhiên (HCMUS):
+-",0.7574750830564784,0.5418060200668896,0.4318936877076412
+Chính sách xét tuyển lên cao học tại Trường Đại học Kinh tế - Luật có những điểm gì nổi bật?,"UEL có chính sách xét tuyển thẳng lên cao học cho sinh viên tốt nghiệp loại giỏi trở lên hoặc sinh viên năm 3, 4 đạt loại khá với trên 50% tín chỉ tích lũy.","Chính sách xét tuyển lên cao học tại Trường Đại học Kinh tế - Luật (UEL) nổi bật như sau:
+
+1. Xét tuyển thẳng cho cử nhân tốt nghiệp loại giỏi trở lên.
+2. Xét tuyển theo hồ sơ và phỏng vấn.
+3. Sinh viên có thể xin học bổng cao học ở nước ngoài sau khi hoàn thành chương trình.
+4. Có chính sách ưu tiên cho sinh viên năm 3,4 đạt điểm trung bình khá trở lên.
+5. Sinh viên có thể học thạc sĩ sau khi hoàn thành chương trình.
+6. Hiện UEL đã có chính sách xét tuyển thẳng lên cao học",0.4931506849315068,0.35023041474654376,0.40182648401826476
+Triết lý giáo dục của Trường Đại học Khoa học Xã hội và Nhân văn là gì?,"Tại Trường Đại học Khoa học Xã hội và Nhân văn, triết lý giáo dục của Trường là ""Toàn diện - Khai phóng và Đa văn hóa"".","Triết lý giáo dục của Trường Đại học Khoa học Xã hội và Nhân văn là:
+
+* Giáo dục toàn diện.
+* Giáo dục khai phóng.
+* Giáo dục tiên tiến, đậm đà bản sắc dân tộc.
+* Hướng tới một hệ thống lý thuyết có hiệu quả cao.
+* Khoa luôn đề cao tình thần học thuật.",0.5846153846153848,0.5,0.476923076923077
+"Theo thông tin từ Trường Đại học Bách khoa, nếu Luật Sở hữu trí tuệ sửa đổi coi tài sản trí tuệ là nguồn lực kinh tế quan trọng và cho phép sử dụng dữ liệu SHTT để huấn luyện AI, thì sản phẩm do AI tạo ra sẽ được bảo hộ bản quyền trong điều kiện nào, và vai trò của Chính phủ cùng giáo dục đại học trong việc này là gì?","Theo Trường Đại học Bách khoa, sản phẩm do AI tạo ra sẽ được bảo hộ bản quyền nếu có sự đóng góp sáng tạo đáng kể của con người. Nếu AI tự động tạo ra mà không có sự tham gia của con người, sản phẩm đó không được bảo hộ. Chính phủ sẽ quy định chi tiết điều kiện bảo hộ, và sở hữu trí tuệ sẽ được đưa vào giáo dục đại học để nâng cao nhận thức.","Theo thông tin từ Trường Đại học Bách khoa, nếu Luật Sở hữu trí tuệ sửa đổi coi tài sản trí tuệ là nguồn lực kinh tế quan trọng và cho phép sử dụng dữ liệu SHTT để huấn luyện AI, thì sản phẩm do AI tạo ra sẽ được bảo hộ bản quyền trong điều kiện sau:
+
+1. Nếu sản phẩm do AI tự động tạo ra không có sự tham gia của con người, không được bảo hộ bản quyền.
+2. Nếu con người sử dụng AI như một công cụ để tạo ra sản phẩm và có đóng góp sáng tạo đáng kể (ý tưởng, chỉ đạo, lựa chọn, chỉnh sửa kết quả của",0.7508771929824563,0.5017667844522967,0.456140350877193
+Trường Đại học Ngoại thương có những quy định chung về tổ chức và hành chính nào?,"Trường Đại học Ngoại thương có website cung cấp thông tin về sứ mạng, tầm nhìn, sơ đồ cơ cấu tổ chức, chức năng, nhiệm vụ, quyền hạn của các đơn vị trực thuộc.","Trường Đại học Ngoại thương có các quy định chung về tổ chức và hành chính như sau:
+
+1. Thông tin giới thiệu về tổ chức, chức năng, nhiệm vụ, quyền hạn của Trường và các đơn vị trực thuộc.
+2. Thông tin cơ bản trên website trường bao gồm sứ mạng, tầm nhìn, sơ đồ tổ chức, chức năng, nhiệm vụ, quyền hạn của từng đơn vị, quá trình hình thành và phát triển của Trường và các đơn vị.
+3. Các văn bản quy định liên quan đến hoạt động của Trường.
+4. Thông tin về thủ tục hành chính, quy trình, thủ tục, hồ sơ, nơi tiếp nhận, thông tin g",0.45414847161572053,0.3700440528634361,0.4017467248908297
+Trường Đại học Bách khoa có những điều kiện gì về điểm học tập để xét tuyển?,"Tại Trường Đại học Bách khoa, thí sinh phải có điểm trung bình cả năm lớp 12 từ 8.0 trở lên.","Trường Đại học Bách khoa, ĐHQG-HCM có những điều kiện về điểm học tập để xét tuyển như sau:
+
+- Điểm trung bình tích lũy tại thời điểm xét lớn hơn 7,0 theo thang điểm 10,0 hoặc 2,8 theo thang điểm 4,0.
+- Điểm trung bình học kỳ gần nhất lớn hơn 7,5 theo thang điểm 10,0 hoặc 3,0 theo thang điểm 4,0.",0.41481481481481486,0.19548872180451124,0.31111111111111106
+Trường Đại học Khoa học Xã hội và Nhân văn có quy định về yêu cầu tiếng Anh đầu vào không?,"Tại Trường Đại học Khoa học Xã hội và Nhân văn, không có thông tin về quy định yêu cầu tiếng Anh đầu vào của trường.","Trường Đại học Khoa học Xã hội và Nhân văn có quy định về yêu cầu tiếng Anh đầu vào như sau:
+
+- Đối tượng tuyển sinh: 
+  - Có bằng cử nhân chuyên ngành Ngôn ngữ Anh, Sư phạm tiếng Anh hoặc tương đương từ một trường đại học hợp pháp.
+  - Đáp ứng yêu cầu tiếng Anh đầu vào của chương trình (một trong các điều kiện sau):
+    - Điểm IELTS 6.5 (không có kỹ năng dưới 6.0)
+    - TOEFL iBT 79 hoặc CEFR C1
+  - Có kinh nghiệm giảng dạy tại các cơ sở giáo",0.4285714285714286,0.34444444444444444,0.3736263736263736
+"Trường Đại học Bách khoa đã thực hiện những bước nào để phát triển và duy trì chất lượng các chương trình đào tạo kỹ thuật của mình, từ kiểm định quốc tế đến cơ sở vật chất và nội dung chuyên ngành?","Trường Đại học Bách khoa duy trì chất lượng chương trình đào tạo thông qua việc đạt các kiểm định quốc tế như CTI và ENAEE-EUR@ACE Label từ năm 1999, với quá trình tái kiểm định liên tục. Trường đầu tư cơ sở vật chất chất lượng cao tại các cơ sở Lý Thường Kiệt và Dĩ An, bao gồm phòng thí nghiệm hiện đại và ký túc xá. Các chương trình như Vật lý Kỹ thuật và Kỹ thuật Xây dựng được xây dựng với kiến thức nền tảng vững chắc, nội dung chuyên ngành linh hoạt và được hỗ trợ bởi các phòng thí nghiệm chuyên sâu.","Trường Đại học Bách khoa đã thực hiện các bước sau để phát triển và duy trì chất lượng các chương trình đào tạo kỹ thuật:
+
+1. Xây dựng và kiểm định theo chuẩn ABET: Từ năm 2008, Trường đã xây dựng và kiểm định hai chương trình đào tạo Khoa học Máy tính và Kỹ thuật Máy tính theo chuẩn ABET, một chuẩn quốc tế được áp dụng tại các trường đại học Mỹ. Điều này giúp nâng cao chất lượng của hai chương trình.
+
+2. Đạt chuẩn HCERES và AUN-QA: Trường đã đạt chuẩn HCERES (của Châu Âu) và AUN-QA",0.7234042553191491,0.3792048929663608,0.3829787234042553
+"Điểm tiếng Anh đầu vào của Trường Đại học Bách khoa, Đại học Kinh tế và Trường Đại học Khoa học Xã hội và Nhân văn có gì khác nhau?","Trường Đại học Bách khoa quy đổi chứng chỉ tiếng Anh quốc tế (IELTS Academic ≥ 5.0, TOEFL iBT ≥ 46, TOEIC Nghe – Đọc ≥ 460 & Nói – Viết ≥ 200) thành điểm môn tiếng Anh. Đại học Kinh tế yêu cầu điểm trung bình học tập tiếng Anh lớp 12 từ 7.0 hoặc điểm thi môn tiếng Anh THPT năm 2026 từ 7.0 trở lên. Trường Đại học Khoa học Xã hội và Nhân văn yêu cầu học bạ THPT phải có điểm tiếng Anh hoặc chứng chỉ tiếng Anh trình độ A1 trở lên đối với ngành Ngôn ngữ Anh.","Trường Đại học Bách khoa áp dụng quy đổi chứng chỉ tiếng Anh quốc tế sang điểm môn Tiếng Anh trong xét tuyển đại học chính quy. Trường Đại học Kinh tế không có thông tin cụ thể về quy đổi chứng chỉ tiếng Anh quốc tế sang điểm môn Tiếng Anh. Trường Đại học Khoa học Xã hội và Nhân văn yêu cầu điểm tiếng Anh đầu vào phải đạt từ 7.0 trở lên, trong khi Trường Đại học Bách khoa không có yêu cầu về điểm tiếng Anh đầu vào.",0.7789473684210527,0.5724381625441697,0.5403508771929825
+Trường Đại học Bách khoa và Trường Đại học Khoa học Xã hội và Nhân văn đã thực hiện những hoạt động nào trong cùng khoảng thời gian?,"Trong khoảng thời gian được đề cập, Trường Đại học Bách khoa đã tổ chức Hội nghị lần I Ban Đại diện Cộng đồng Cựu sinh viên Phú Thọ - Bách khoa nhiệm kỳ II (2024-2029) vào ngày 09/01/2026, nhằm tổng kết hoạt động nhiệm kỳ I (2020-2024) và đề ra phương hướng cho năm 2026. Cùng thời điểm, Trường Đại học Khoa học Xã hội và Nhân văn đã tổ chức chương trình ""Trung Thu Yêu Thương"" với chủ đề ""Ánh Trăng Sáng"" vào ngày 04/10/2025.","Trường Đại học Bách khoa và Trường Đại học Khoa học Xã hội và Nhân văn đã thực hiện các hoạt động như sau:
+
+- Trường Đại học Bách khoa đã ký kết thỏa thuận hợp tác với Trường Đại học Khoa học Xã hội và Nhân văn, hướng đến gia tăng hiệu quả trong các hoạt động chung giai đoạn 2026-2030.
+- Trường Đại học Khoa học Xã hội và Nhân văn đã tham gia Ngày hội Lựa chọn nguyện vọng xét tuyển đại học, cao đẳng năm 2025 tại Trường Đại học Bách Khoa, Đại học Quốc gia Thành phố Hồ Chí",0.6458333333333334,0.25874125874125875,0.3958333333333333
+Chương trình đào tạo quốc tế tại Trường Đại học Ngoại thương có những quy định gì?,"Tại Trường Đại học Ngoại thương, các chương trình đào tạo quốc tế tại Cơ sở II là chương trình liên kết với các trường đại học nước ngoài và do đối tác cấp bằng.","Chương trình đào tạo quốc tế tại Trường Đại học Ngoại thương có những quy định sau:
+
+1. **Ngôn ngữ giảng dạy**: Ngôn ngữ giảng dạy trong các chương trình quốc tế là hoàn toàn bằng Tiếng Anh.
+
+2. **Giảng viên nước ngoài**: Nhà trường bố trí mời giảng viên nước ngoài giảng dạy các môn tiếng Anh cho sinh viên năm thứ 1. Từ năm 2 trở đi, giảng viên của ĐHNT trực tiếp giảng dạy các môn học, giảng viên nước ngoài hỗ trợ tư vấn học thuật trực tiếp cho sinh viên theo mô hình 1:1.
+
+3. **Học thêm tiếng Hàn/Hoa**: Chương trình",0.4491525423728814,0.3076923076923077,0.3389830508474576
+"Trường Đại học Bách khoa thực hiện quy trình quản lý thông tin học phần, bao gồm việc sinh viên đăng ký, cấu trúc môn học, lưu trữ hồ sơ và quy định sĩ số lớp, theo các bước nào?","Tại Trường Đại học Bách khoa, quy trình quản lý thông tin học phần bắt đầu bằng việc Phòng Đào tạo tổ chức cho sinh viên đăng ký học phần. Dựa trên nhu cầu sinh viên và kế hoạch của Khoa, Phòng Đào tạo xếp thời khóa biểu, có tính đến sĩ số lớp học phần đã được quy định (ví dụ: học phần đại cương 140+, thực hành 25-35). Nội dung môn học, bao gồm lý thuyết, thực hành, tiểu luận, được mô tả trong đề cương môn học. Các hồ sơ học phần này do giảng viên lập và được Khoa lưu trữ theo quy định.","Trường Đại học Bách khoa thực hiện quy trình quản lý thông tin học phần theo các bước sau:
+
+1. Sinh viên đăng ký môn học tại MyBK, chọn loại hình lớp phù hợp và thời gian đăng ký.
+2. Trường rà soát và thông báo thời khóa biểu chính thức cho các Khoa.
+3. Khoa quản lý môn học thông báo thời khóa biểu đến các bộ môn phụ trách môn học.
+4. Bộ môn thông báo thời khóa biểu đến giảng viên.
+5. Sinh viên thực hiện thủ tục đăng ký môn học và đóng học phí theo quy định.
+6. Trường tổ chức đăng ký môn học và đóng học phí the",0.7456647398843932,0.37209302325581395,0.43352601156069365
+Chương trình đào tạo của Trường Đại học Khoa học Tự nhiên có yêu cầu về việc tham gia quảng bá hình ảnh của trường không?,"Tại Trường Đại học Khoa học Tự nhiên, có, sinh viên có thể tham gia quảng bá hình ảnh Nhà trường thông qua việc là tác giả hoặc đồng tác giả của các sản phẩm/dự án truyền thông được đăng tải trên các kênh thông tin chính thống.","Chương trình đào tạo của Trường Đại học Khoa học Tự nhiên yêu cầu các sinh viên tham gia quảng bá hình ảnh của trường thông qua các hoạt động như tham gia các cuộc thi, tìm hiểu lịch sử, đóng góp cho văn bản quy phạm pháp luật, và tham gia các đợt lấy ý kiến.",0.7151515151515152,0.34355828220858897,0.5212121212121212
+Trường Đại học Bách khoa có những hình thức hỗ trợ nào cho sinh viên về mặt ngoại ngữ?,"Tại Trường Đại học Bách khoa, học bổng Eiffel của Bộ ngoại giao Pháp yêu cầu sinh viên có chứng chỉ Tiếng Pháp DELF B1 hoặc Tiếng Anh.","Trường Đại học Bách khoa, ĐHQG-HCM có nhiều hình thức hỗ trợ cho sinh viên về mặt ngoại ngữ:
+
+1. Học bổng: Sinh viên có thể nhận học bổng khuyến khích học tập với giá trị lên tới 120% học phí mỗi học kỳ.
+
+2. Học bổng quốc tế: Có học bổng dành riêng cho sinh viên tham gia các chương trình đào tạo quốc tế, học bổng IELTS và Pre-English với mức hỗ trợ tới 10 triệu đồng mỗi suất.
+
+3. Học bổng từ các đoàn thể, hoạt động câu lạc bộ, đối tác nước ngoài và doanh nghiệp.",0.3431372549019608,0.1782178217821782,0.2549019607843137
+"Chương trình đào tạo tại FTU, UEH, UEL và HCMUT có những điểm gì khác biệt về ngôn ngữ giảng dạy và yêu cầu chuẩn đầu ra ngoại ngữ?","Tại FTU, các chương trình đào tạo cử nhân đều giảng dạy bằng tiếng Anh. UEH có các chương trình đánh giá trình độ tiếng Anh đầu vào cho sinh viên. UEL có chương trình đào tạo bằng tiếng Anh với môi trường học tập hoàn toàn bằng tiếng Anh. HCMUT chủ yếu giảng dạy bằng tiếng Việt, một số môn chuyên ngành năm cuối dạy bằng tiếng Anh hoặc tiếng Pháp, và yêu cầu chuẩn ngoại ngữ tốt nghiệp là TOEIC hoặc DELF/TCF.","Chương trình đào tạo tại các trường Đại học Kinh tế - Luật (FTU), Trường Đại học Kinh tế TPHCM (UEH), Trường Đại học Kinh tế - Luật (UEL) và Học viện Tài chính - Ngân hàng (HCMUT) đều tập trung vào việc giảng dạy bằng tiếng Anh. Tuy nhiên, có một số điểm khác biệt về ngôn ngữ giảng dạy và yêu cầu chuẩn đầu ra ngoại ngữ:
+
+1. **Ngôn ngữ giảng dạy**:
+   - **FTU**: Giảng dạy bằng tiếng Việt.
+   - **UEH**: Giảng dạy bằng tiếng Việt.
+   - **UEL**: Giảng dạy bằng tiếng Việt",0.7017543859649122,0.3674911660777386,0.4
+Điểm chuẩn tuyển sinh thạc sĩ đợt 1 năm 2026 của UEH và điểm chuẩn xét tuyển đợt 2 năm 2025 của UEL có gì khác biệt?,"UEH thông báo điểm chuẩn tuyển sinh chương trình đào tạo trình độ thạc sĩ đợt 1 năm 2026 phương thức thi tuyển, trong khi UEL thông báo điểm chuẩn xét tuyển trình độ thạc sĩ và kế hoạch nhập học kỳ tuyển sinh sau đại học đợt 2 năm 2025. HCMUSSH công bố kết quả xét tuyển đại học năm 2023 bằng phương thức xét tuyển dựa vào kết quả kỳ thi Tốt nghiệp THPT và điểm chuẩn trúng tuyển có điều kiện các phương thức xét tuyển sớm đại học chính quy năm 2023.",Mình chưa tìm thấy tài liệu xác nhận số tín chỉ của chương trình thạc sĩ ngành đợt 1 năm 2026 của ueh và điểm chuẩn xét tuyển đợt 2 năm 2025 của uel tại trường được hỏi. Mình không muốn dùng thông tin của ngành hoặc bậc đào tạo khác để trả lời nhầm.,0.6448979591836735,0.2551440329218107,0.3836734693877551
+Đội ngũ giảng viên của Trường Đại học Bách khoa và Trường Đại học Kinh tế - Luật có những điểm nào khác biệt?,"Đội ngũ giảng viên của Trường Đại học Bách khoa và Trường Đại học Kinh tế - Luật có những điểm khác biệt rõ rệt, tập trung vào lĩnh vực đào tạo của mỗi trường. Cụ thể, Trường Đại học Bách khoa hướng tới trang bị cho sinh viên kỹ năng quản lý dự án và hiểu biết sâu sắc về các quy định, luật pháp liên quan đến lĩnh vực xây dựng. Ngược lại, Trường Đại học Kinh tế - Luật nổi bật với đội ngũ giảng viên có trình độ chuyên môn cao, kinh nghiệm thực tiễn phong phú và đa số đạt học vị từ Thạc sĩ, Tiến sĩ trở lên, bao gồm cả Phó giáo sư, phù hợp với ngành đào tạo về kinh tế và luật.","Đội ngũ giảng viên của Trường Đại học Bách khoa và Trường Đại học Kinh tế - Luật có những điểm khác biệt sau:
+
+1. Trường Đại học Bách khoa có đội ngũ giảng viên giàu kinh nghiệm, trình độ chuyên môn cao, đa dạng về lĩnh vực và quốc tịch.
+
+2. Trường Đại học Kinh tế - Luật có đội ngũ giảng viên giàu kinh nghiệm, trình độ chuyên môn cao, đa dạng về lĩnh vực và quốc tịch, đặc biệt là có nhiều giảng viên đến từ nước ngoài.
+
+3. Trường Đại học Bách khoa có cơ sở vật chất hiện đại, thư viện rộng rãi, tiện nghi.
+
+4. Trường",0.7780821917808219,0.4573002754820937,0.4986301369863013
+"Giữa Trường Đại học Bách khoa, Trường Đại học Ngoại thương, thông tin về chuong trinh dao tao khác nhau như thế nào?","Tại Trường Đại học Bách khoa, các quy định về lưu trữ học vụ và hiệu lực thi hành được ban hành kèm theo quyết định có hiệu lực từ học kỳ 1 năm học 2021-2022. Trong khi đó, Trường Đại học Ngoại thương quy định thời gian nộp hồ sơ là đầu mỗi học kỳ (Tháng 08 và tháng 02) khi có thông báo.","Trường Đại học Bách khoa và Trường Đại học Ngoại thương đều có chương trình đào tạo bằng tiếng Anh, nhưng có những khác biệt quan trọng:
+
+1. Trường Đại học Bách khoa:
+   - Chương trình đào tạo bằng tiếng Việt
+   - Học phí khoảng 15 triệu đồng/HK
+   - Địa điểm học tại Cơ sở Dĩ An
+   - Sinh viên được phân ngành từ năm thứ 2 dựa trên kết quả học tập và kế hoạch đào tạo
+
+2. Trường Đại học Ngoại thương:
+   - Chương trình đào tạo bằng tiếng Anh
+   - Học phí khoảng 42 triệu đồng/HK
+   - Địa",0.5447154471544715,0.21311475409836064,0.3414634146341463
+Trường Đại học Bách khoa có thông tin gì về học phí cho học kỳ 2 năm học 2025 – 2026?,"Trường Đại học Bách khoa đã có thông tin về việc miễn, giảm học phí cho sinh viên đại học chính quy trong học kỳ 2 năm học 2025 – 2026, theo quy định tại Nghị định số 238/2025/NĐ-CP.","Trường Đại học Bách khoa, ĐHQG-HCM thông tin về học phí cho học kỳ 2 năm học 2025 - 2026 như sau:
+
+- Gia hạn học phí học kỳ 2 năm học 2024 - 2025.
+- Gia hạn học phí học kỳ 2 năm học 2024-2025.
+- Gia hạn đóng học phí học kỳ 241 đối với sinh viên hệ chính quy.
+- Quyết định V/v Gia hạn đóng học phí HK2 năm học 2023 – 2024.
+- Học bổ",0.5750000000000001,0.35443037974683544,0.42500000000000004
+"Trường Đại học Bách khoa quy định về đối tượng sinh viên như thế nào, trong khi Đại học Kinh tế cho phép sinh viên học cùng lúc hai chương trình đào tạo?","Tại Trường Đại học Bách khoa, 'sinh viên' được hiểu chung cho toàn bộ người học bậc cao đẳng, đại học, học viên cao học, dự bị nghiên cứu sinh, nghiên cứu sinh và người học tạm trú. Trong khi đó, Đại học Kinh tế có quy định về việc sinh viên có thể học cùng lúc hai chương trình đào tạo, bao gồm đào tạo song ngành, đào tạo song ngành tích hợp và đào tạo song CTĐT.","Trường Đại học Bách khoa quy định đối tượng sinh viên là sinh viên đăng ký học thêm một học phần của một chương trình đào tạo khác ngoài chương trình chính đang theo học, cần có sự đồng ý của Khoa quản lý hai ngành sinh viên theo học cùng đồng ý giao đề tài, phân công giảng viên và bảo vệ bằng hội đồng đánh giá luận văn tốt nghiệp chung của cả hai ngành. Sinh viên có thể đăng ký tốt nghiệp cả hai ngành và được xét cấp hai bằng cùng lúc.
+
+Trong khi đó, Đại học Kinh tế cho phép sinh viên học cùng lúc hai chương trình đào tạo, với điều kiện sinh viên phải đáp ứng",0.6622516556291391,0.33999999999999997,0.390728476821192
+"Theo thông tin về Trường Đại học Bách khoa, các kỹ sư Hóa học sau khi tốt nghiệp có thể tham gia vào những quy trình công việc chính nào?","Các kỹ sư Hóa học tốt nghiệp Trường Đại học Bách khoa có thể tham gia vào các quy trình công việc chính như quản lý vận hành và vận hành các hệ thống thiết bị công nghệ sản xuất ngành Hóa, thiết kế và tính toán hệ thống, nghiên cứu và phát triển sản phẩm, cũng như phân tích và quản lý chất lượng sản phẩm.","Kỹ sư Hóa học tốt nghiệp Trường Đại học Bách khoa có thể tham gia vào các quy trình công việc chính như:
+
+1. Thiết kế các giải pháp kỹ thuật về quy trình công nghệ, như lọc - hóa dầu, hóa dược, sản xuất sản phẩm hóa hữu cơ, vô cơ, kỹ thuật phân tích, công nghệ điện hóa- chống ăn mòn, vv.
+
+2. Tính toán kỹ thuật, nghiên cứu khoa học trong các lĩnh vực công nghiệp liên quan.
+
+3. Nghiên cứu, phát triển sản phẩm và đánh giá tính chất các loại vật liệu.
+
+4. Tư vấn kỹ thuật về các loại vật liệu.
+
+5. L",0.7197231833910034,0.5156794425087108,0.5121107266435986
+"Tại Trường Đại học Bách khoa, nếu một học viên thạc sĩ tốt nghiệp đại học ngành gần cần học Khối kiến thức bổ sung, thì quy định về khối kiến thức này có hiệu lực áp dụng cho các khóa tuyển sinh từ năm nào và liệu các quy định đó có thể được ban hành dưới dạng quyết định dựa trên các căn cứ pháp lý nào?","Tại Trường Đại học Bách khoa, nếu học viên thạc sĩ tốt nghiệp đại học ngành gần cần học Khối kiến thức bổ sung, quy định liên quan có hiệu lực áp dụng cho các khóa tuyển sinh từ năm 2021. Các quy định này thường được ban hành dưới dạng quyết định, dựa trên các căn cứ pháp lý như Luật, Nghị định, Chỉ thị, Thông tư liên tịch.","Quy định về khối kiến thức bổ sung áp dụng cho các khóa tuyển sinh từ năm 2020. Các quy định này có thể được ban hành dưới dạng quyết định dựa trên các căn cứ pháp lý như Điều 2 của Quy chế đào tạo thạc sĩ tại Trường Đại học Bách khoa, ĐHQG-HCM.",0.7589743589743589,0.6321243523316062,0.5948717948717949
+"Trường Đại học Bách khoa có quy định như thế nào về việc xếp và công bố thời khóa biểu các lớp học phần, bao gồm cả các lớp Kỹ năng mềm trong chương trình CLC và việc đăng ký lớp dự thính cho sinh viên VLVH?","Tại Trường Đại học Bách khoa, Phòng đào tạo chịu trách nhiệm xếp và công bố thời khóa biểu các lớp học phần công khai ít nhất 01 tuần trước khi áp dụng. Đối với các lớp Kỹ năng mềm trong chương trình CLC, quy mô khoảng 30 sinh viên/lớp và thường triển khai vào học kỳ 1 năm thứ nhất. Sinh viên VLVH chủ yếu học chung với sinh viên chính quy; khi đăng ký các lớp dự thính ngoài giờ hành chính hoặc cuối tuần, họ được ưu tiên tính học phí như lớp mở riêng cho VLVH.","Trường Đại học Bách khoa, ĐHQG-HCM có quy định cụ thể về việc xếp và công bố thời khóa biểu các lớp học phần, bao gồm cả các lớp Kỹ năng mềm trong chương trình CLC và việc đăng ký lớp dự thính cho sinh viên VLVH như sau:
+
+1. Thời khóa biểu xếp thời khoá biểu theo quy định của trường, bao gồm các học kỳ, các lớp học phần và các hình thức giảng dạy.
+
+2. Thời khóa biểu được công bố công khai trước khi áp dụng ít nhất 1 tuần, ngoại trừ các trường hợp khẩn cấp/bất khả kháng.
+
+3. Trong trường hợp bất",0.7305389221556886,0.42168674698795183,0.44311377245508987
+Trường Đại học Khoa học Xã hội và Nhân văn có yêu cầu gì về chứng chỉ tiếng Anh VSTEP?,"Tại Trường Đại học Khoa học Xã hội và Nhân văn, thí sinh có nhu cầu sử dụng chứng chỉ VSTEP bậc 3-5 (tương đương B1, B2, C1) để xét điều kiện tiếng Anh bậc đại học và sau đại học.","Trường Đại học Khoa học Xã hội và Nhân văn, ĐHQG-HCM yêu cầu thí sinh có chứng chỉ tiếng Anh VSTEP bậc 3-5 (tương ứng trình độ B1, B2 và C1) để xét điều kiện tiếng Anh ở bậc ĐH & SĐH.",0.8571428571428572,0.6666666666666666,0.773109243697479
+Thông tin về khen thưởng thành tích tốt nghiệp tại Trường Đại học Khoa học Tự nhiên như thế nào?,"Tại Trường Đại học Khoa học Tự nhiên, sinh viên tốt nghiệp có điểm trung bình khóa học từ 8.0 trở lên và xếp loại rèn luyện toàn khóa từ Tốt trở lên sẽ được khen thưởng thành tích tốt nghiệp loại Giỏi.","Thông tin về khen thưởng thành tích tốt nghiệp tại Trường Đại học Khoa học Tự nhiên như sau:
+
+- Thành tích tốt nghiệp được chia thành 4 danh hiệu: Thủ khoa Trường, Thủ khoa Ngành, Xuất sắc, Giỏi.
+- Thủ khoa Trường dành cho sv tốt nghiệp có điểm trung bình khóa học cao nhất toàn trường và xếp loại rèn luyện toàn khóa học từ Khá trở lên.
+- Thủ khoa Ngành dành cho sv tốt nghiệp có điểm trung bình khóa học cao nhất ngành học và xếp loại rèn luyện toàn khóa học từ Khá trở lên.
+- SV tốt nghiệp có điểm trung bình khóa học từ",0.5528455284552846,0.47540983606557374,0.45528455284552843
+Trường Đại học Bách khoa và Trường Đại học Khoa học Xã hội và Nhân văn có những quy định nào về việc gia hạn học phí và các chương trình hỗ trợ tài chính khác cho sinh viên năm học 2024-2025?,"Trường Đại học Bách khoa có các quyết định về việc gia hạn đóng học phí học kỳ 2 năm học 2024-2025 và học kỳ 2, 3 năm học 2024-2025 đối với sinh viên hệ chính quy, đồng thời có học bổng khuyến khích học tập. Trường Đại học Khoa học Xã hội và Nhân văn có mẫu đơn gia hạn học phí, chương trình trả góp học phí đặc biệt cùng Shinhan Bank, và thông báo về việc thu hồ sơ miễn giảm học phí, trợ cấp xã hội, hỗ trợ chi phí học tập cho các học kỳ và các khóa sinh viên khác nhau trong năm học 2024-2025.","Trường Đại học Bách khoa và Trường Đại học Khoa học Xã hội và Nhân văn đều có các quy định về việc gia hạn học phí và hỗ trợ tài chính cho sinh viên năm học 2024-2025:
+
+1. Trường Đại học Bách khoa:
+- Gia hạn học phí học kỳ 1 năm học 2024-2025.
+- Chương trình hỗ trợ sinh viên có hoàn cảnh khó khăn mượn tiền đóng học phí.
+- Thông báo về việc gia hạn thời gian nộp học phí cho sinh viên gặp khó khăn.
+
+2. Trường Đại học Khoa học Xã hội và Nhân văn",0.8012422360248448,0.5437499999999998,0.4596273291925466
+Chương trình thạc sĩ nghiên cứu tại Trường Đại học Bách khoa chú trọng những gì về phương pháp và tư duy?,"Chương trình thạc sĩ nghiên cứu tại Trường Đại học Bách khoa tập trung cung cấp kiến thức chuyên sâu và phương pháp nghiên cứu khoa học chuyên sâu. Học viên được trang bị kỹ năng tư duy phản biện, tư duy sáng tạo và khả năng nghiên cứu độc lập.",Mình chưa tìm thấy tài liệu xác nhận số tín chỉ của chương trình thạc sĩ ngành nghiên cứu tại trường đại học bách khoa chú trọng những gì về phương pháp và tư duy tại trường được hỏi. Mình không muốn dùng thông tin của ngành hoặc bậc đào tạo khác để trả lời nhầm.,0.5921787709497206,0.3050847457627119,0.41340782122905023
+"Giữa Trường Đại học Khoa học Xã hội và Nhân văn, Trường Đại học Bách khoa, thông tin về quy che quy dinh khác nhau như thế nào?","Cả hai trường đều có định hướng phát triển liên quan đến việc ứng dụng và khai thác tài sản trí tuệ trong kỷ nguyên chuyển đổi số và AI. Cụ thể, Trường Đại học Bách khoa tập trung vào việc biến tài sản trí tuệ thành tài sản có thể định giá và lưu thông, đóng góp cho tăng trưởng kinh tế. Trường Đại học Khoa học Xã hội và Nhân văn cũng có liên quan đến việc kiểm soát dịch bệnh và bình thường hóa, có thể gián tiếp liên quan đến việc ứng dụng công nghệ.","Trường Đại học Khoa học Xã hội và Nhân văn và Trường Đại học Bách khoa đều có quy chế đánh giá kết quả rèn luyện sinh viên, nhưng có một số điểm khác biệt:
+
+1. Trường Đại học Khoa học Xã hội và Nhân văn có quy chế được ban hành kèm theo Quyết định số 1562/QĐ-XHNV-CTSV, trong khi Trường Đại học Bách khoa không có quy chế riêng.
+
+2. Trường Đại học Khoa học Xã hội và Nhân văn có quy chế hiệu lực từ ngày ký, trong khi Trường Đại học Bách khoa không có quy chế nào được công bố",0.625,0.22516556291390727,0.375
+"Nếu Trường Đại học Bách khoa hỗ trợ sinh viên tham gia các cuộc thi quốc tế như BorNEO HackWKnd 2026 tập trung vào AI và phát triển cộng đồng, đồng thời xây dựng liên kết với đối tác trong nước để hỗ trợ sinh viên nghiên cứu khoa học và tạo ra các sản phẩm thực tiễn như hệ thống giao thông TP.HCM, và Phòng Công tác sinh viên tổ chức sinh hoạt công dân định kỳ cho sinh viên K2024, K2023, thì nhà trường có những khuyến cáo gì về y tế học đường cho viên chức, người lao động và người học, đặc biệt tại cơ sở Dĩ An - Bình Dương?","Trường Đại học Bách khoa khuyến cáo viên chức, người lao động và người học tích cực thực hiện các biện pháp phòng chống dịch bệnh cúm mùa, sốt xuất huyết (bao gồm phun thuốc diệt muỗi tại cơ sở Dĩ An - Bình Dương), và tăng cường phòng, chống dịch COVID-19 cùng các bệnh đường hô hấp.","Trường Đại học Bách khoa cần có các khuyến cáo cụ thể về y tế học đường cho viên chức, người lao động và sinh viên, đặc biệt tại cơ sở Dĩ An - Bình Dương, bao gồm:
+
+1. Tổ chức các buổi tập huấn y tế định kỳ cho nhân viên, sinh viên và người lao động về các bệnh truyền nhiễm phổ biến, cách phòng ngừa và xử lý khi mắc bệnh.
+
+2. Tạo điều kiện thuận lợi cho việc khám sức khỏe định kỳ cho tất cả các đối tượng, đảm bảo an toàn trong quá trình khám chữa bệnh.
+
+3. Tổ chức các lớp huấn luyện về an toàn lao động, phòng",0.6231884057971014,0.3722627737226277,0.39855072463768115
+Trường Đại học Khoa học Xã hội và Nhân văn và Trường Đại học Bách khoa có quy định khác nhau về việc hủy đăng ký học phần và học phí không?,"Tại Trường Đại học Khoa học Xã hội và Nhân văn, học viên chuyển khoản thành công mới có tên trong danh sách lớp, đăng ký chưa chuyển khoản xem như chưa đăng ký thành công, và học phí cần nhập đúng số tiền theo thông báo. Trong khi đó, Trường Đại học Bách khoa quy định các học phần hủy đăng ký sẽ không bị tính học phí nếu không vi phạm điều kiện đăng ký.","Trường Đại học Khoa học Xã hội và Nhân văn và Trường Đại học Bách khoa đều có quy định về việc hủy đăng ký học phần và học phí. Tuy nhiên, có một số điểm khác biệt:
+
+1. Trường Đại học Khoa học Xã hội và Nhân văn:
+   - Sinh viên có thể đăng ký rút học phần để nhận điểm rút học phần.
+   - Việc rút đăng ký học phần phải được thực hiện trước 02 tuần so với tuần kết thúc học kỳ và trước ngày thi đối với các học phần có tổ chức thi.
+   - Việc rút đăng ký học phần phải đảm bảo số tín chỉ tối thiểu học kỳ như quy định",0.6266666666666667,0.33557046979865773,0.4066666666666667
+Chương trình đào tạo của Trường Đại học Bách khoa và Trường Đại học Khoa học Xã hội và Nhân văn có những điểm chung nào?,"Chương trình đào tạo của Trường Đại học Bách khoa và Trường Đại học Khoa học Xã hội và Nhân văn đều hướng đến việc phát triển kỹ năng cho sinh viên. Trường Đại học Bách khoa có ""Quy định tổng hợp về học vụ và đào tạo bậc đại học"" bao gồm các quy chế, chuẩn chương trình đào tạo theo các Thông tư của Bộ Giáo dục và Đào tạo, cùng với các quy định nội bộ về học vụ. Trong khi đó, Trường Đại học Khoa học Xã hội và Nhân văn nhấn mạnh ""sứ mạng đào tạo và phục vụ cộng đồng"" thông qua các khóa học như ""tư vấn tâm lý học đường"", và các học phần rèn luyện kỹ năng mềm (như Giải quyết vấn đề, Tư duy sáng tạo) và kỹ năng xã hội (như Báo chí, Sân khấu) cho sinh viên, thường triển khai vào học kỳ 1 năm thứ nhất.","Chương trình đào tạo của Trường Đại học Bách khoa và Trường Đại học Khoa học Xã hội và Nhân văn có những điểm chung sau:
+
+1. Hai trường đều có chương trình đào tạo sau đại học.
+2. Hai trường đều có 17 chương trình đào tạo tiến sĩ và 35 chương trình đào tạo thạc sĩ.
+3. Học viên sau đại học của cả hai trường đều được giảng dạy, hướng dẫn bởi giáo sư, tiến sĩ và các nhà khoa học đầu ngành.
+4. Hai trường đều có cơ hội tham gia các hội thảo khoa học để nâng cao kỹ năng nghiên cứu.
+5. Học viên sau đại học",0.6618357487922706,0.3592233009708738,0.45893719806763283
+"Quy trình xử lý chênh lệch điểm thi giữa các giảng viên ở UEH, HCMUT, HCMUSSH và UEL như thế nào?","Tại UEH, giảng viên cần ký số bảng điểm và trình Trưởng đơn vị đào tạo hoặc người phụ trách chuyên môn ký số. HCMUT quy định giảng viên cần thống nhất lại nếu điểm chênh lệch quá 02 điểm (thang điểm 10), hoặc trình Chủ nhiệm Bộ môn quyết định nếu không thống nhất được. HCMUSSH cho phép sinh viên khiếu nại trực tiếp với giảng viên phụ trách học phần đối với điểm quá trình và điểm giữa kỳ, hoặc làm đơn gửi đơn vị phụ trách công tác khảo thí để phúc tra bài thi kết thúc học phần. UEL yêu cầu thí sinh trúng tuyển đăng nhập bằng tài khoản và mật khẩu được cấp để khai báo, cập nhật thông tin cá nhân và giấy tờ nhập học.","Quy trình xử lý chênh lệch điểm thi giữa các giảng viên ở các trường đại học khác nhau như sau:
+
+1. Trường Đại học Kinh tế TPHCM (UEH):
+- Giảng viên chấm thi phải đảm bảo tính chính xác, đầy đủ, rõ ràng.
+- Có quy định về sửa chữa điểm trong quá trình chấm thi.
+- Giảng viên chấm thi phải ký tên vào các bài thi và bảng điểm.
+- Có quy định về hạn nộp bảng điểm gốc và xử lý sai sót trong bảng điểm.
+
+2. Học viện Ngân hàng TP.HCM (HCMUT):
+- Giảng viên chấm thi phải đảm bảo tính",0.6792452830188679,0.2926829268292683,0.3288409703504043
+Trường Đại học Bách khoa và Trường Đại học Kinh tế - Luật có những quy định và thông tin gì về quy trình xét tuyển và các bước sau khi trúng tuyển?,"Trường Đại học Bách khoa cung cấp các mốc thời gian quan trọng cho xét tuyển thẳng 2025, bao gồm đăng ký và nộp hồ sơ trước 30/06/2025, nộp lệ phí từ 29/07 đến 05/08/2025, và xác nhận nhập học cùng kích hoạt tài khoản BKNetID trước 30/08/2025. Trường Đại học Kinh tế - Luật năm 2024 có 05 phương thức xét tuyển, như xét tuyển thẳng, ưu tiên xét tuyển, thi THPT, thi đánh giá năng lực, và chứng chỉ quốc tế. Trường cũng áp dụng tiêu chí phụ như thứ tự nguyện vọng hoặc môn chính để xét chọn thí sinh có cùng điểm.","Trường Đại học Bách khoa và Trường Đại học Kinh tế - Luật đều có quy trình xét tuyển và sau khi trúng tuyển như sau:
+
+1. **Quy trình xét tuyển:**
+   - Trường Đại học Bách khoa: Thực hiện theo quy định của Bộ GD&ĐT và thông báo của trường.
+   - Trường Đại học Kinh tế - Luật: Tổ chức xét tuyển theo phương thức xét tuyển kết hợp phỏng vấn.
+
+2. **Bước sau khi trúng tuyển:**
+   - Trường Đại học Bách khoa: Sinh viên cần thực hiện các thủ tục xác nhận nhập học theo quy định của Bộ GD&",0.677115987460815,0.334384858044164,0.3824451410658308
+"So sánh quy định về việc hoãn thi và điểm I giữa các trường HCMUS, UEH, HCMUT và HCMUSSH?","Tại HCMUS, sinh viên không đóng học phí cho học phần được điểm I khi đăng ký học lại. UEH quy định sinh viên vắng thi kết thúc học phần mà không làm thủ tục hoãn thi sẽ nhận điểm 0, và điểm I sẽ chuyển thành 0 nếu không thi lại trong 1 năm. HCMUT yêu cầu học viên nộp đơn hoãn thi kèm minh chứng trong 5 ngày làm việc và đã hoàn thành các phần bắt buộc, đóng đủ học phí. HCMUSSH không tổ chức thi lại cho sinh viên dự thi không đạt hoặc vắng thi, và sinh viên vắng có lý do chính đáng được dự thi đợt kế tiếp.","So sánh quy định về việc hoãn thi và điểm I giữa các trường HCMUS, UEH, HCMUT và HCMUSSH:
+
+1. **Hoãn thi**:
+   - **HCMUS**: Sinh viên vắng mặt trong buổi thi có lý do chính đáng được hoãn thi và nhận điểm I.
+   - **UEH**: Sinh viên vắng mặt trong buổi thi có lý do chính đáng được hoãn thi và nhận điểm I.
+   - **HCMUT**: Sinh viên vắng mặt trong buổi thi có lý do chính đáng được hoãn thi và nhận điểm I.
+   - **HCMUSSH**: Sinh viên",0.6666666666666666,0.2937062937062937,0.3541666666666667
+"Dựa trên các thông tin tuyển sinh được cung cấp, Trường Đại học Kinh tế - Luật và Trường Đại học Bách khoa có cùng thông tin về lệ phí xét tuyển không?","Trường Đại học Kinh tế - Luật quy định mức thu lệ phí xét tuyển là 950.000đ/hồ sơ. Trong khi đó, các thông tin về Trường Đại học Bách khoa không đề cập cụ thể về lệ phí xét tuyển, mà chỉ cung cấp thông tin liên hệ và danh sách các chương trình đào tạo như Khoa học Máy tính. Do đó, không thể so sánh mức lệ phí xét tuyển giữa hai trường dựa trên các thông tin này.","Không, các trường Đại học Kinh tế - Luật và Đại học Bách khoa có thông tin lệ phí xét tuyển khác nhau. Trường Đại học Kinh tế - Luật cung cấp lệ phí xét tuyển là 300.000 đồng/hồ sơ, trong khi Trường Đại học Bách khoa có lệ phí xét tuyển là 25.000 đồng/nguyện vọng.",0.7135678391959799,0.45685279187817257,0.4623115577889447
+"Nếu thí sinh đã hoàn thành việc đăng ký thông tin tuyển sinh tại Cổng tuyển sinh của Trường Đại học Bách khoa, thì bước tiếp theo để tra cứu thông tin trúng tuyển là gì?","Sau khi hoàn thành đăng ký thông tin tuyển sinh và học nhóm các môn cốt lõi bậc Đại học tại Trường Đại học Bách khoa, Phòng Đào tạo sẽ gửi mail thông báo kết quả trúng tuyển.",Bước tiếp theo để tra cứu thông tin trúng tuyển là tra cứu kết quả xét tuyển trực tuyến tại Cổng tuyển sinh trường ĐH Bách khoa.,0.6095238095238095,0.2718446601941748,0.32380952380952377
+"Tại Trường Đại học Khoa học Tự nhiên, điều kiện về điểm trung bình để xét học bổng là gì?","Để xét học bổng, sinh viên cần có điểm trung bình học kỳ liền trước từ 8.0 trở lên, và không có học phần nào dưới 5.0.",Điểm trung bình để xét học bổng phải từ 7.0 trở lên.,0.5714285714285715,0.3934426229508197,0.38095238095238093
+Trường Đại học Bách khoa có hỗ trợ bảo hiểm y tế cho sinh viên không?,Trường Đại học Bách khoa có quy định về mức hỗ trợ bảo hiểm y tế cho sinh viên với các mốc thời gian 9 tháng (284.310 đồng) và 12 tháng (379.080 đồng). Đại học Kinh tế TP.,"Trường Đại học Bách khoa, ĐHQG-HCM hỗ trợ bảo hiểm y tế cho sinh viên. Sinh viên được lựa chọn đóng bảo hiểm y tế định kỳ theo 03 phương thức: 3 tháng, 6 tháng, 12 tháng. Mức đóng bảo hiểm y tế hằng tháng của sinh viên bằng 4,5% mức lương cơ sở. Ngân sách nhà nước hỗ trợ 30%, người tham gia đóng 70%.",0.5263157894736843,0.3333333333333333,0.42105263157894735
+Trường Đại học Bách khoa có quy định về gia hạn học phí không?,Trường Đại học Bách khoa có quy định về việc gia hạn thời gian nộp học phí cho người học.,"Trường Đại học Bách khoa có quy định về gia hạn học phí như sau:
+
+- Người học có thể gia hạn thời gian nộp học phí sang học kỳ kế tiếp khi gặp khó khăn đột xuất không thể nộp đúng thời hạn.
+- Thời gian gia hạn tối đa là 01 học kỳ kế tiếp và 04 học kỳ trong suốt thời gian học tại trường.
+- Thời điểm nộp hồ sơ gia hạn chậm nhất là tuần thứ 04 tính từ đầu học kỳ.
+- Học phí gia hạn được xem xét giảm hoặc huỷ bỏ.
+- Sau thời hạn gia hạn, người học phải làm thủ tục thu hồi để tiếp tục học.",0.2828282828282828,0.24489795918367346,0.2828282828282828
+"Tại Trường Đại học Bách khoa, sinh viên cần làm gì và đáp ứng điều kiện nào để hoãn thi kết thúc môn học, đặc biệt khi có liên quan đến việc chuyển đổi hình thức đào tạo hoặc cơ sở học và quy định về học phí?","Tại Trường Đại học Bách khoa, sinh viên muốn hoãn thi cần nộp đơn xin hoãn thi kèm minh chứng trong 5 ngày làm việc sau ngày thi, đã hoàn thành các phần bắt buộc của môn học, và không bị cấm thi. Điều kiện tiên quyết là đã nộp đủ học phí của học kỳ tương ứng. Đối với sinh viên chuyển hình thức đào tạo, học phí sẽ được tính theo quy định mới nhất. Sinh viên vắng thi có lý do chính đáng sẽ nhận điểm I và được dự thi thay thế trong vòng một năm.","Để hoãn thi kết thúc môn học tại Trường Đại học Bách khoa, sinh viên cần:
+
+1. Đóng học phí đủ và đúng hạn.
+2. Đưa đơn xin hoãn thi và minh chứng liên quan đến Phòng Đào tạo sau đại học ít nhất 30 ngày trước ngày thi kết thúc môn học.
+3. Đảm bảo đã hoàn thành các phần bắt buộc của môn học.
+4. Không bị giảng viên phụ trách giảng dạy môn học đề nghị cấm thi.
+5. Đơn xin hoãn thi đã được phê duyệt chấp thuận.
+
+Đối với trường hợp chuyển đổi hình thức đào tạo hoặc cơ sở học, sinh",0.782051282051282,0.44516129032258067,0.4807692307692308
+Chương trình Summer Program 2025 của Trường Đại học Bách khoa có bao nhiêu sinh viên quốc tế và từ những quốc gia nào tham dự?,"Tại Trường Đại học Bách khoa, chương trình Summer Program 2025 có 17 sinh viên quốc tế từ Indonesia, Malaysia, Nhật Bản, Ấn Độ, Trung Quốc và Đài Loan tham dự.","Chương trình Summer Program 2025 của Trường Đại học Bách khoa có 17 sinh viên quốc tế tham dự, đến từ 6 quốc gia châu Á: Indonesia, Malaysia, Nhật Bản, Ấn Độ, Trung Quốc và Đài Loan.",0.8764044943820225,0.7816091954022989,0.6741573033707865
+Cơ sở vật chất giảng dạy ngành Quản trị du lịch và lữ hành tại Trường Đại học Kinh tế - Luật có điểm gì khác biệt với các cơ sở của Trường Đại học Bách khoa hợp tác cùng công ty dầu khí?,"Trường Đại học Kinh tế - Luật trang bị phòng học máy lạnh, Internet tốc độ cao miễn phí và thư viện lớn cho sinh viên ngành Quản trị du lịch và lữ hành. Trong khi đó, Trường Đại học Bách khoa hợp tác với các công ty dầu khí như PVD, Cuu Long JOC, PVEP, Con Son, Lam Son, Phu Quy, JVPC, Vietsopetro.","Cơ sở vật chất giảng dạy ngành Quản trị du lịch và lữ hành tại Trường Đại học Kinh tế - Luật có điểm khác biệt so với Trường Đại học Bách khoa hợp tác cùng công ty dầu khí như sau:
+
+1. Trường Đại học Kinh tế - Luật tập trung vào lĩnh vực kinh tế, luật và quản trị kinh doanh, trong khi Trường Đại học Bách khoa tập trung vào lĩnh vực khoa học tự nhiên và công nghệ.
+
+2. Trường Đại học Kinh tế - Luật có chương trình đào tạo chuyên ngành Quản trị du lịch và lữ hành, trong khi Trường Đại học Bách khoa không có chương trình",0.48062015503875966,0.3515625,0.3565891472868217
+"So sánh cơ hội nhận học bổng và tỷ lệ có việc làm sau tốt nghiệp giữa Trường Đại học Bách khoa, Đại học Kinh tế, Trường Đại học Kinh tế - Luật và Trường Đại học Ngoại thương?","Tại Trường Đại học Bách khoa, sinh viên ngành Kỹ thuật Xây dựng có cơ hội nhận học bổng từ cựu sinh viên và doanh nghiệp với tổng trị giá 1 tỷ đồng/năm, và 100% kỹ sư có việc làm sau tốt nghiệp. Đại học Kinh tế có các chương trình học bổng đặc thù theo yêu cầu nhà tài trợ và ưu tiên sinh viên song ngành. Trường Đại học Kinh tế - Luật ghi nhận hơn 90% sinh viên tốt nghiệp ngành Toán kinh tế có việc làm tại các doanh nghiệp uy tín. Trường Đại học Ngoại thương có cơ hội nhận học bổng cao khi chuyển tiếp và 90% sinh viên tốt nghiệp SolBridge làm việc tại các tập đoàn lớn.","So sánh cơ hội nhận học bổng và tỷ lệ có việc làm sau tốt nghiệp giữa Trường Đại học Bách khoa, Đại học Kinh tế, Trường Đại học Kinh tế - Luật và Trường Đại học Ngoại thương:
+
+1. **Học bổng**:
+   - **Trường Đại học Bách khoa**: Có cơ hội nhận học bổng từ nhiều nguồn, bao gồm học bổng trao đổi và học bổng toàn phần sau đại học.
+   - **Đại học Kinh tế**: Có nhiều học bổng khuyến khích học tập trong và ngoài nước.
+   - **Trường Đại học Kinh tế - Luật**: Có học bổ",0.6744186046511628,0.3742690058479532,0.38953488372093026
+Trường Đại học Bách khoa có những phương thức nào để sinh viên đăng ký môn học?,"Tại Trường Đại học Bách khoa, nhưng nếu SV đăng ký vài học phần để giữ tình trạng của SV, nếu đủ điều kiện tốt nghiệp SV đăng ký Rút môn học theo quy trình và phải thanh toán học phí theo quy định.","Trường Đại học Bách khoa có các phương thức sau để sinh viên đăng ký môn học:
+
+1. Đăng ký môn học trực tuyến tại MyBK.
+2. Xem lịch học vụ công bố tại hcmut.edu.vn.
+3. Tham gia lớp học trực tuyến hoặc truyền hình.
+4. Đăng ký môn học qua các phòng trực tiếp của Khoa.
+5. Tham gia các buổi học trực tiếp tại các phòng học.
+6. Đăng ký môn học qua các kênh truyền hình hoặc phát thanh.",0.4848484848484849,0.2142857142857143,0.3434343434343434
+"So sánh chương trình đào tạo tích hợp chứng chỉ nghề nghiệp quốc tế tại UEH, UEL và các kỹ năng nghề nghiệp được nhấn mạnh tại HCMUSSH, HCMUT?","Tại UEH, có các chương trình Kế toán tích hợp chứng chỉ nghề nghiệp quốc tế ACCA và ICAEW. UEL cũng triển khai chương trình đào tạo tích hợp Cử nhân Kinh tế chuyên ngành Kế toán với chứng chỉ quốc tế ICAEW CFAB. Trong khi đó, HCMUSSH nhấn mạnh khả năng giao tiếp hiệu quả và hợp tác tốt, còn HCMUT tập trung vào kỹ năng phân tích, đánh giá, thiết kế, vận hành và quản lý các mạng lưới, hệ thống.","Chương trình đào tạo tích hợp chứng chỉ nghề nghiệp quốc tế tại Trường Đại học Kinh tế - Luật (UEL) và Trường Đại học Kinh tế - Luật (UEH) đều tập trung vào việc cung cấp kiến thức chuyên sâu và kỹ năng thực tiễn trong lĩnh vực liên quan. Tuy nhiên, có một số điểm khác biệt:
+
+1. **IELTS và TOEFL**: UEH yêu cầu IELTS 6.5 hoặc TOEFL 580 hoặc tương đương, trong khi UEL yêu cầu IELTS 6.5 hoặc TOEFL 590 hoặc tương đương.
+
+2. **Kỹ năng mềm",0.649056603773585,0.2737642585551331,0.339622641509434

@@ -1,0 +1,124 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "qa",
+  "dataset_name": "vix_story",
+  "dataset_size": 22633341,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/ura-hcmut/VixSTORY@acf7b9ef8c1c31363ab76d3992b72b263c61be94/data/train.parquet": {
+      "num_bytes": 2460128,
+      "checksum": null
+    },
+    "hf://datasets/ura-hcmut/VixSTORY@acf7b9ef8c1c31363ab76d3992b72b263c61be94/data/validation.parquet": {
+      "num_bytes": 263829,
+      "checksum": null
+    },
+    "hf://datasets/ura-hcmut/VixSTORY@acf7b9ef8c1c31363ab76d3992b72b263c61be94/data/test.parquet": {
+      "num_bytes": 4505424,
+      "checksum": null
+    }
+  },
+  "download_size": 7229381,
+  "features": {
+    "id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "question": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "answer": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "hop_level": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "question_type": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "scope": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "topic": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "school_ids": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "school_names": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "context_ids": {
+      "feature": {
+        "dtype": "string",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "contexts": {
+      "feature": {
+        "context_id": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "school_id": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "text": {
+          "dtype": "string",
+          "_type": "Value"
+        },
+        "title": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      "_type": "List"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 29862722,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 8412258,
+      "num_examples": 2553,
+      "dataset_name": "vix_story"
+    },
+    "validation": {
+      "name": "validation",
+      "num_bytes": 745419,
+      "num_examples": 246,
+      "dataset_name": "vix_story"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 13475664,
+      "num_examples": 1700,
+      "dataset_name": "vix_story"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
